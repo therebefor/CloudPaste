@@ -171,10 +171,10 @@ export function useFileOperations() {
    * 获取文件直链并复制到剪贴板
    * @param {FsDirectoryItem} item
    * @param {number|null} [expiresIn]
-   * @param {boolean} [forceDownload=true]
+   * @param {boolean} [forceDownload=false]
    * @returns {Promise<FileOperationResult>}
    */
-  const getFileLink = async (item, expiresIn = null, forceDownload = true) => {
+  const getFileLink = async (item, expiresIn = null, forceDownload = false) => {
     if (item.isDirectory) {
       return {
         success: false,
